@@ -67,10 +67,27 @@
   },
   "license": "ISC",
   "devDependencies": {
-    "@eslint/js": "^9.22.0",
-    "electron": "^43.4.1",
-    "electron-builder": "^26.15.3",
-    "eslint": "^9.22.0",
-    "globals": "^16.0.0"
+    "@eslint/js": "^10.0.1",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1"
+  },
+  "overrides": {
+    "tar": "^8.1.12",
+    "minimatch": "^11.0.22",
+    "plist": "^6.0.1",
+    "semver": "~7.8.6",
+    "undici": "^8.14.1",
+    "@electron/osx-sign": "^2.7.2",
+    "@electron/universal": "^3.0.6",
+    "dmg-license": "^1.0.11",
+    "builder-util": "^26.16.0",
+    "builder-util-runtime": "^9.7.0",
+    "dmg-builder": "^26.18.0",
+    "electron-publish": "^26.18.0",
+    "app-builder-lib": "^26.18.0",
+    "electron-builder-squirrel-windows": "^26.18.0",
+    "config-file-ts": "^0.2.8-rc1"
   }
 }
