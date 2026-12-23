@@ -10,7 +10,8 @@
     "dist:deb": "electron-builder --linux deb",
     "dist:appimage": "electron-builder --linux AppImage",
     "dist:rpm": "electron-builder --linux rpm",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "dist:mac": "electron-builder --mac dmg zip"
   },
   "build": {
     "appId": "com.tkmxqrd.chess-electron",

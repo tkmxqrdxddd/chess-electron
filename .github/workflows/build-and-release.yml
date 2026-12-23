@@ -112,6 +112,7 @@ jobs:
 
   build-macos:
     runs-on: macos-latest
+    timeout-minutes: 30
 
     steps:
       - name: Checkout repository
@@ -127,7 +128,7 @@ jobs:
         run: npm ci
 
       - name: Build macOS DMG
-        run: npm run dist -- --publish never
+        run: npm run dist:mac -- --publish never
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
