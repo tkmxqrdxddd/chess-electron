@@ -75,20 +75,11 @@
     "globals": "^17.15.1"
   },
   "overrides": {
-    "tar": "^8.1.12",
-    "minimatch": "^11.0.25",
-    "plist": "^6.0.1",
-    "semver": "~7.8.6",
-    "undici": "^8.14.1",
-    "@electron/osx-sign": "^2.7.2",
-    "@electron/universal": "^3.0.6",
-    "dmg-license": "^1.0.11",
-    "builder-util": "^26.16.0",
-    "builder-util-runtime": "^9.7.0",
-    "dmg-builder": "^26.18.0",
-    "electron-publish": "^26.18.0",
-    "app-builder-lib": "^26.18.0",
-    "electron-builder-squirrel-windows": "^26.18.0",
-    "config-file-ts": "^0.2.8-rc1"
+    "tar": "^8.2.4",
+    "@electron/universal": {
+      "@electron/asar": {
+        "glob": "^15.0.14"
+      }
+    }
   }
 }
