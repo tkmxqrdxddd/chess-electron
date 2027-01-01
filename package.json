@@ -76,7 +76,7 @@
   },
   "overrides": {
     "tar": "^8.1.12",
-    "minimatch": "^11.0.22",
+    "minimatch": "^11.0.25",
     "plist": "^6.0.1",
     "semver": "~7.8.6",
     "undici": "^8.14.1",
